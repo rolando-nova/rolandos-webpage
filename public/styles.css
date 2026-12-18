@@ -585,7 +585,6 @@ p { margin: 0; text-wrap: pretty; }
 .achv__item p { color: var(--ink-muted); font-size: 16px; }
 
 /* ---------- SIDE QUESTS ---------- */
-.adhd__def { margin-top: 16px; font: 400 13px/1.5 var(--font-mono); color: var(--ink-muted); }
 .quests { margin-top: clamp(48px, 6vw, 80px); }
 .quests__grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
 .quest {
