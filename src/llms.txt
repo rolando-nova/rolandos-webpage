@@ -1,0 +1,17 @@
+# Rolando Castañón
+
+> CEO y fundador de Nova Code (Ciudad de México). Más de diez años en Google, Meta, Uber, Accenture y TIBCO; hoy lleva empresas de México y LATAM del Excel a la IA.
+
+## Trayectoria
+- 2025–hoy: CEO y fundador, Nova Code. IA, desarrollo cloud y transformación digital; alianzas con Google Cloud, NVIDIA y Odoo.
+- 2023–2025: Application Modernization Consultant, Google.
+- 2020–2023: Solutions Architect, Meta.
+- 2018–2020: Technical Account Manager, Uber.
+- 2016–2018: IT Associate Manager y Team Lead, Accenture.
+- 2013–2016: Software Engineer, TIBCO Software.
+- Ingeniería en Sistemas Computacionales, Instituto Politécnico Nacional.
+
+## Enlaces
+- [Perfil](https://SITE_DOMAIN/)
+- [LinkedIn](https://www.linkedin.com/in/rcastanonm/)
+- [Nova Code](https://novacode.io)

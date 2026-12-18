@@ -1,0 +1,144 @@
+// Rolando Castañón — interacciones. Sin dependencias.
+(() => {
+  const root = document.documentElement;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add('js');
+
+  // Year
+  document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+  // Split hero title into words (keeps inner spans such as .grad-text)
+  const splitWords = (el) => {
+    let i = 0;
+    const wrap = (node) => {
+      [...node.childNodes].forEach((child) => {
+        if (child.nodeType === Node.TEXT_NODE) {
+          const frag = document.createDocumentFragment();
+          child.textContent.split(/(\s+)/).forEach((part) => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.append(part); return; }
+            const w = document.createElement('span');
+            w.className = 'word';
+            const inner = document.createElement('span');
+            inner.textContent = part;
+            inner.style.setProperty('--i', i++);
+            w.append(inner);
+            frag.append(w);
+          });
+          child.replaceWith(frag);
+        } else if (child.nodeType === Node.ELEMENT_NODE) {
+          const w = document.createElement('span');
+          w.className = 'word';
+          const inner = document.createElement('span');
+          inner.style.setProperty('--i', i++);
+          child.replaceWith(w);
+          inner.append(child);
+          w.append(inner);
+        }
+      });
+    };
+    wrap(el);
+  };
+  document.querySelectorAll('[data-split]').forEach(splitWords);
+  requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('is-loaded')));
+
+  // Reveal on scroll: IO at 0.18, once; stagger (i % 4) × 70ms among siblings
+  const reveals = [...document.querySelectorAll('.reveal')];
+  reveals.forEach((el) => {
+    const sibs = [...el.parentElement.children].filter((c) => c.classList.contains('reveal'));
+    el.style.setProperty('--i', sibs.indexOf(el) % 4);
+  });
+
+  const countUp = (el) => {
+    const target = Number(el.dataset.count);
+    const prefix = el.dataset.prefix || '';
+    const suffix = el.dataset.suffix || '';
+    if (reduce) return;
+    const dur = 1100;
+    const t0 = performance.now();
+    const tick = (t) => {
+      const k = Math.min(1, (t - t0) / dur);
+      const eased = 1 - Math.pow(1 - k, 3);
+      el.textContent = `${prefix}${Math.round(target * eased)}${suffix}`;
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+
+  if (reduce || !('IntersectionObserver' in window)) {
+    reveals.forEach((el) => el.classList.add('is-in'));
+  } else {
+    const vh = innerHeight;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('is-in');
+        e.target.querySelectorAll('[data-count]').forEach(countUp);
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.18 });
+    reveals.forEach((el) => {
+      // Anything already on screen at load is never hidden
+      if (el.getBoundingClientRect().top < vh) el.classList.add('is-in');
+      else io.observe(el);
+    });
+  }
+
+  // Pinned story: scroll progress 0–1 → --p (image opens) and --t (text appears)
+  const pin = document.querySelector('[data-pin]');
+  if (pin && !reduce) {
+    const media = pin.querySelector('.story__media');
+    const text = pin.querySelector('.story__text');
+    let ticking = false;
+    const clamp = (v) => Math.max(0, Math.min(1, v));
+    const update = () => {
+      ticking = false;
+      const r = pin.getBoundingClientRect();
+      const total = r.height - innerHeight;
+      const p = clamp(-r.top / (total * 0.55));
+      const e = 1 - Math.pow(1 - p, 3);
+      media.style.setProperty('--p', e.toFixed(4));
+      text.style.setProperty('--t', clamp((p - 0.45) / 0.45).toFixed(4));
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) { addEventListener('scroll', onScroll, { passive: true }); update(); }
+      else removeEventListener('scroll', onScroll);
+    }).observe(pin);
+    update();
+  }
+
+  // Nav: mark the section in view
+  const links = [...document.querySelectorAll('.nav__links a')];
+  const sections = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const navIo = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        links.forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === `#${e.target.id}`));
+        links.forEach((a) => { if (a.hasAttribute('aria-current')) a.setAttribute('aria-current', 'true'); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach((s) => navIo.observe(s));
+  }
+
+  // Marquee: pause when off screen or tab hidden
+  const marquee = document.querySelector('.marquee');
+  if (marquee && 'IntersectionObserver' in window) {
+    let onScreen = true;
+    const sync = () => marquee.classList.toggle('is-paused', !onScreen || document.hidden);
+    new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; sync(); }).observe(marquee);
+    document.addEventListener('visibilitychange', sync);
+  }
+
+  // Gallery: arrow keys scroll the track
+  const track = document.querySelector('.gallery__track');
+  if (track) {
+    track.addEventListener('keydown', (ev) => {
+      if (ev.key !== 'ArrowRight' && ev.key !== 'ArrowLeft') return;
+      ev.preventDefault();
+      const step = track.firstElementChild.getBoundingClientRect().width + 20;
+      track.scrollBy({ left: ev.key === 'ArrowRight' ? step : -step, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  }
+})();
