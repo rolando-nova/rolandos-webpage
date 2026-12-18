@@ -1,9 +1,9 @@
 # Button
-Botón cuadrado con esquina recortada y sombra pixelada que se "presiona" al hacer clic.
+Píldora con borde fino. Sin sombras ni esquinas recortadas: la seguridad se transmite con calma.
 
-- **Principal** (`.rc-btn--primary`): fondo `orange`, texto `on-orange`. Uno por vista, para la acción que más importa ("Hablemos").
-- **Secundario** (`.rc-btn--secondary`): borde `ink`, fondo `surface-100` (opaco, para que la sombra no duplique el texto).
-- **Enlace** (`.rc-link`): `orange-text` subrayado, para acciones dentro de texto.
-- Envuelve el botón en `.rc-btn-wrap` para la sombra pixelada (`drop-shadow`, porque `clip-path` recorta un `box-shadow`).
-- Alto mínimo de 48px; foco con anillo `focus` de 3px.
-- Texto en sentence case, sin signos de exclamación. La flecha → solo en la acción principal.
+- **Principal** (`.rc-btn--primary`): fondo `accent`, texto `on-accent` (5.5:1). Uno por vista, para la acción que más importa ("Invítame a tu evento").
+- **Secundario** (`.rc-btn`): fondo transparente, borde `ink` al 28%; al pasar el puntero, borde `ink` completo.
+- **Enlace** (`.rc-link`): `accent-text` subrayado, para acciones dentro de texto.
+- La flecha (`.rc-btn__arrow`, `aria-hidden`) solo en la acción principal; se desplaza 3px al pasar el puntero.
+- Alto mínimo de 48px (44px en `--sm`). Foco: anillo `focus` de 2px.
+- Texto en sentence case, sin signos de exclamación.

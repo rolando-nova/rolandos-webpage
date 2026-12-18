@@ -1,41 +1,20 @@
 <!-- @dsCard height=300 -->
-<div class="cv">
-  <svg class="cv__art" width="960" height="300" viewBox="0 0 960 300" aria-hidden="true">
-    <!--
-      blocks: navy slab 240×300 (space-24 × 2.5, bleeds top and bottom), orange 160×160 bleeding off the top-right, cube-yellow 96×64 bottom-right
-      arrangement: one tall slab with satellites, all right of x=480
-      pattern: geometric, modular, literal motif (Rubik's cube) → a 3×3 face of 56px stickers on the slab, orange centre; plus a 4-step 8-bit staircase of 16px pixels
-      steps and radii: space-2 (8px) gaps, space-4 (16px) pixels, radius-sticker (4px) on stickers, radius-0 on blocks
-    -->
-    <rect class="navy" x="560" y="0" width="240" height="300"/>
-    <rect class="orange" x="816" y="0" width="144" height="160"/>
-    <rect class="yellow" x="816" y="236" width="96" height="64"/>
-    <g>
-      <rect class="st" x="588" y="58" width="56" height="56"/>
-      <rect class="st" x="652" y="58" width="56" height="56"/>
-      <rect class="st" x="716" y="58" width="56" height="56"/>
-      <rect class="st" x="588" y="122" width="56" height="56"/>
-      <rect class="st c" x="652" y="122" width="56" height="56"/>
-      <rect class="st" x="716" y="122" width="56" height="56"/>
-      <rect class="st" x="588" y="186" width="56" height="56"/>
-      <rect class="st" x="652" y="186" width="56" height="56"/>
-      <rect class="st" x="716" y="186" width="56" height="56"/>
-    </g>
-    <rect class="orange" x="496" y="236" width="16" height="16"/><rect class="orange" x="512" y="252" width="16" height="16"/>
-    <rect class="orange" x="528" y="268" width="16" height="16"/><rect class="orange" x="544" y="284" width="16" height="16"/>
-  </svg>
+<div class="cv" data-theme="dark">
+  <div class="cv__grid rc-blueprint" aria-hidden="true"></div>
+  <div class="cv__cube"><div class="rc-wcube" aria-hidden="true" style="--s:150px"><div class="rc-wcube__body"><div class="rc-wcube__face"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="rc-wcube__face"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="rc-wcube__face"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="rc-wcube__face"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="rc-wcube__face"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="rc-wcube__face"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div>
   <div class="cv__text">
-    <div class="cv__name">Rolando<br>Castañón</div>
-    <div class="cv__tag">Ingeniero, emprendedor y conferencista. No es magia, es JavaScript.</div>
+    <p class="cv__coords">Ciudad de México · 19.43° N, 99.13° W</p>
+    <div class="cv__name">Rolando Castañón</div>
+    <div class="cv__tag">Del Excel a la <em class="rc-serif">IA</em>. Sistema de diseño personal.</div>
   </div>
 </div>
 <style>
   body { margin: 0; }
-  .cv { position: relative; width: 960px; height: 300px; background: var(--surface-100); overflow: hidden; }
-  .cv__art { position: absolute; inset: 0; }
-  .navy { fill: var(--navy); } .orange { fill: var(--orange); } .yellow { fill: var(--cube-yellow); }
-  .st { fill: var(--cube-white); rx: var(--radius-sticker); } .st.c { fill: var(--orange); }
-  .cv__text { position: absolute; left: 40px; bottom: 32px; max-width: 440px; }
-  .cv__name { font: 700 88px/.95 var(--font-display); letter-spacing: -.03em; color: var(--ink); }
-  .cv__tag { margin-top: 16px; font: 400 14px/1.4 var(--font-body); color: var(--ink-muted); }
+  .cv { position: relative; width: 960px; height: 300px; overflow: hidden; background: var(--surface-100); color: var(--ink); }
+  .cv__grid { position: absolute; inset: 0; opacity: .6; mask-image: radial-gradient(ellipse 60% 80% at 75% 50%, #000, transparent 85%); }
+  .cv__cube { position: absolute; right: 120px; top: 70px; }
+  .cv__text { position: absolute; left: 48px; bottom: 40px; max-width: 560px; }
+  .cv__coords { margin: 0 0 20px; font: 400 12px/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+  .cv__name { font: 500 72px/.95 var(--font-sans); letter-spacing: -.05em; }
+  .cv__tag { margin-top: 16px; font: 400 18px/1.4 var(--font-sans); color: var(--ink-muted); }
 </style>

@@ -7,7 +7,7 @@
   // Year
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
-  // Split hero title into words (keeps inner spans such as .grad-text)
+  // Split hero title into words (conserva elementos internos como .serif)
   const splitWords = (el) => {
     let i = 0;
     const wrap = (node) => {
@@ -41,25 +41,6 @@
   };
   document.querySelectorAll('[data-split]').forEach(splitWords);
   requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('is-loaded')));
-
-  // Terminal del hero: escribe letra por letra (respeta movimiento reducido)
-  const term = document.querySelector('[data-type]');
-  if (term && !reduce) {
-    const nodes = [];
-    const walk = (n) => n.childNodes.forEach((c) => (c.nodeType === Node.TEXT_NODE ? nodes.push([c, c.data]) : walk(c)));
-    walk(term);
-    nodes.forEach(([n]) => { n.data = ''; });
-    let ni = 0; let ci = 0;
-    const step = () => {
-      if (ni >= nodes.length) return;
-      const [n, full] = nodes[ni];
-      n.data = full.slice(0, ++ci);
-      if (ci >= full.length) { ni++; ci = 0; }
-      const ch = full[ci - 1];
-      setTimeout(step, ch === '\n' ? 380 : 22 + Math.random() * 30);
-    };
-    setTimeout(step, 1100);
-  }
 
   // Reveal on scroll: IO at 0.18, once; stagger (i % 4) × 70ms among siblings
   const reveals = [...document.querySelectorAll('.reveal')];
@@ -180,13 +161,15 @@
     sections.forEach((s) => navIo.observe(s));
   }
 
-  // Cursor de la terminal: se pausa fuera de pantalla o con la pestaña oculta
-  const termBox = document.querySelector('.term');
-  if (termBox && 'IntersectionObserver' in window) {
-    let vis = true;
-    const syncT = () => termBox.classList.toggle('is-paused', !vis || document.hidden);
-    new IntersectionObserver(([e]) => { vis = e.isIntersecting; syncT(); }).observe(termBox);
-    document.addEventListener('visibilitychange', syncT);
+  // Cubos de alambre: giran solo en pantalla y con la pestaña visible
+  if ('IntersectionObserver' in window) {
+    document.querySelectorAll('.wcube').forEach((cube) => {
+      let vis = false;
+      const syncC = () => cube.classList.toggle('is-paused', !vis || document.hidden);
+      syncC();
+      new IntersectionObserver(([e]) => { vis = e.isIntersecting; syncC(); }).observe(cube);
+      document.addEventListener('visibilitychange', syncC);
+    });
   }
 
   // Marquee: pause when off screen or tab hidden

@@ -1,92 +1,59 @@
-# Rolando Castañón
+# Rolando Castañón · RC Keynote
 
-Sistema de diseño personal de Rolando Castañón: ingeniero, emprendedor y conferencista. Es geek y juguetón, pero sigue siendo profesional. Toma los colores de sus fotos de estudio (el azul marino del saco y la madera cálida) y les agrega los gustos que lo definen: el cubo Rubik, los videojuegos (God of War, Metal Gear Solid), la terminal y el pixel art.
+Sistema de diseño personal de Rolando Castañón: ingeniero, emprendedor y conferencista. Sustituye a la primera versión (geek y juguetona, con pixel art y HUD de videojuego).
 
-Es independiente de Nova Code. Nova aparece en la historia y como **un solo guiño** visual (el token `nova-wink`), nada más.
+## La idea, en una frase
 
-## Personalidad
+**Geek sofisticado.** Se ve como el sitio de un conferencista de tecnología: editorial, sobrio y con aplomo. Lo geek no se grita, se descubre en los detalles: etiquetas en mono, coordenadas, claves tipo código y un cubo Rubik de alambre que gira despacio.
 
-- **Geek, no infantil.** Los guiños de videojuego y código acompañan al contenido, no lo sustituyen. Un CV real contado como si fuera la ficha de un personaje.
-- **Cercano y directo.** Primera persona, frases cortas, datos concretos.
-- **Juguetón con medida.** Cada sección elige **un** motivo dominante (cubo, HUD, terminal o pixel). Nunca los cuatro juntos.
+## Por qué cambió
 
-## Voz y texto
+La versión juguetona funcionaba como CV, pero restaba autoridad frente a organizadores de eventos, medios y clientes enterprise. Lo que se conserva: azul medianoche + naranja, el cubo Rubik y el guiño de ingeniero. Lo que sale: pixel art, "Player 1", misiones, niveles, barras de XP, sombras duras y fotos inclinadas.
 
-- Sentence case en títulos. Sin signos de exclamación y sin emojis.
-- Las etiquetas HUD numeran como un juego: "Misión 03 · Eventos", "Nivel 04 · Meta". Las cifras salen siempre del CV real.
-- Frases firma permitidas: "No es magia, es JavaScript.", "Player 1", "Nivel 13" (13 años en tecnología).
-- Fechas en DD/MM/AAAA y cifras con separador de miles con coma (70,000).
+## Principios
+
+1. **Calma antes que ruido.** Líneas de 1px, sin sombras, mucho aire. La jerarquía sale del tamaño y del contraste entre papel y medianoche.
+2. **Un acento por vista.** Un botón naranja, una palabra en serif, una celda resuelta del cubo.
+3. **Lo geek es tipográfico.** Mono para etiquetas, metadatos y claves; nunca para párrafos.
+4. **La foto manda.** Los retratos sobre fondo negro se funden con el medianoche del hero; nada de marcos ni recortes decorativos.
+5. **Movimiento con propósito.** Entradas suaves, scroll que revela y un cubo que gira lento. Todo respeta el movimiento reducido y lo que se repite se pausa fuera de pantalla.
 
 ## Color
 
-| Rol | Token | Uso |
-| --- | --- | --- |
-| Fondo | `surface-100` | Crema `#fbf7f0` en claro; azul marino `#0b1630` en las secciones oscuras (`data-theme="dark"`). |
-| Alterno | `surface-200`, `surface-card` | Secciones alternas y tarjetas. |
-| Texto | `ink`, `ink-muted` | Texto principal y secundario (16:1 y 7:1 sobre crema). |
-| Marca | `navy` | Bloques grandes, secciones oscuras y la sombra pixelada. |
-| Acento | `orange` | Botón principal, barras XP, centro del cubo. Es un fondo: el texto sobre él usa `on-orange`. |
-| Texto naranja | `orange-text` | Enlaces y etiquetas HUD (5.1:1 sobre crema). |
-| Cubo | `cube-red`, `cube-green`, `cube-yellow`, `cube-blue`, `cube-white` | Solo decorativos: cubo, pixel art y la barra de la terminal. Nunca para texto ni para estados. |
-| Nova | `nova-wink` | Una sola vez por página: el punto junto a "Nova Code" en la trayectoria. |
+| Token | Papel | Medianoche | Uso |
+|---|---|---|---|
+| `surface-100` | #f5f3ee | #07090f | Fondo |
+| `surface-200` | #ebe7de | #0d1222 | Secciones alternas |
+| `surface-card` | #ffffff | #121a2e | Tarjetas |
+| `ink` | #0b1220 | #f3f0ea | Texto (16.9:1 / 17.5:1) |
+| `ink-muted` | #4a5162 | #a7afc2 | Texto secundario (≥ 6.4:1) |
+| `line` | #d9d3c7 | #262f47 | Líneas finas |
+| `accent` | #e8622c | #e8622c | Botón principal, puntos, cubo |
+| `accent-text` | #ad4116 | #ff8a57 | Texto naranja (≥ 4.8:1) |
 
-Reglas:
-
-- El fondo es claro y las secciones oscuras dan ritmo: hero claro, "Historia" o "TDA" oscura, y así.
-- El naranja nunca es color de texto sobre crema: para eso existe `orange-text`.
-- Nada de degradados de colores. Las únicas "texturas" son los segmentos pixelados de `orange`.
+Ritmo del sitio: hero, historia, highlight reel, TDA, contacto y pie en medianoche; el resto en papel. Nunca fondos con degradados multicolor.
 
 ## Tipografía
 
-| Familia | Fuente | Para qué |
-| --- | --- | --- |
-| `display` | Space Grotesk 500/700 | Títulos. Tracking negativo en tamaños grandes. |
-| `body` | IBM Plex Sans 400/500/600 | Texto corrido, botones, chips. |
-| `mono` | JetBrains Mono 400/600 | Etiquetas HUD (`hud-label`), terminal, cifras. |
-| `pixel` | Silkscreen 400 | Etiquetas de 8 bits (`pixel-tag`): máximo tres palabras, 14px o más. |
-
-Todas son de Google Fonts (licencia OFL). Carga solo los pesos listados, con `display=swap`.
+- **Geist** 400/500: títulos y texto. Títulos en 500 con interletra negativa (-0.04 a -0.05em).
+- **Geist Mono** 400/500: etiquetas de sección (`03 — Eventos`), nav, metadatos, coordenadas, claves (`equipo.personas`).
+- **Instrument Serif** itálica: la palabra acento ("IA", "Aprendo escuchando") y la frase de filosofía.
 
 ## Forma
 
-- **Cuadrado por defecto** (`radius-0`), como el cubo. Solo los chips de hobbies son pill (`radius-pill`) y las fotos grandes usan `radius-md`.
-- **Esquinas recortadas tipo HUD** (`cut-sm`, `cut-md`) en botones y tarjetas: arriba a la derecha y abajo a la izquierda.
-- **Sombra pixelada** (`shadow-pixel`): desplazamiento duro de 4px sin desenfoque, `navy` en claro y `orange` en oscuro. Nunca sombras difusas.
-- **Cuadrícula de 8px** (`space-*`), la misma lógica del cubo 3×3.
+Radios de 6px (chips de certificación), 14px (tarjetas y fotos), 22px (bloques grandes) y píldora (botones y gustos). Borde de 1px `line`. Sin sombras.
 
-## Motivos
+## Motivos geek
 
-1. **Cubo Rubik**: el monograma RC (`RubikMark`), separadores de 3×3 y el gran momento wow: un cubo revuelto que se resuelve con el scroll.
-2. **HUD de videojuego**: etiquetas "Misión"/"Nivel", barras XP con cifras reales, esquinas recortadas, conteos tipo marcador.
-3. **Terminal y código**: `> rolando --about` con efecto de escritura en el hero, cifras en mono.
-4. **Pixel art de 8 bits**: etiquetas Silkscreen, la escalera de píxeles naranjas como divisor y el cursor que parpadea.
+- **Monograma CubeMark**: cubo isométrico de línea con una celda naranja.
+- **WireCube**: cubo Rubik 3D de alambre, en hero y contacto.
+- **Cuadrícula de plano**: líneas de 1px cada 48 o 64px, desvanecidas con una máscara radial, solo sobre medianoche.
+- **Coordenadas y ficha técnica**: `19.43° N, 99.13° W`, `Fig. 01`, `JPG · 3072 × 4608 px`.
 
-## Movimiento
+## Voz
 
-Mucho movimiento, con momentos wow, siempre como mejora progresiva:
-
-- El cubo se resuelve ligado al scroll (`animation-timeline: view()` dentro de `@supports ((animation-timeline: scroll()) and (animation-range: 0% 100%))`). Sin soporte, se muestra resuelto.
-- La terminal escribe letra por letra; los contadores del HUD suben al entrar en pantalla.
-- Hover de botones con `steps()`: se mueven "a saltos", como sprites.
-- Duraciones: `dur-fast` (120ms), `dur-base` (280ms), `dur-cube` (900ms).
-- **`prefers-reduced-motion: reduce`**: todo queda en su estado final, sin escritura ni parpadeo y con el cubo resuelto.
-
-## Fotografía
-
-- Las fotos de estudio con la pared de madera son la base: combinan con la paleta crema, marino y naranja.
-- El retrato del hero lleva `shadow-pixel-lg`.
-- Fotos con otras personas solo con su consentimiento.
+Primera persona, directa, sin humo. Fechas en DD/MM/YYYY, montos en MXN. Sentence case en botones, sin signos de exclamación.
 
 ## Accesibilidad
 
-- Texto de 4.5:1 o más en ambos temas (los pares están en el `usage` de cada token).
-- Foco visible: anillo `focus` de 3px con separación de 3px.
-- Objetivos táctiles de 44px o más; los botones miden 48px.
-- La información nunca depende solo del color ni de la animación.
-
-## No hacer
-
-- No usar morado, lavanda ni cian de Nova como colores del sistema.
-- No mezclar los cuatro motivos geek en una misma sección.
-- No usar degradados, emojis, tarjetas con borde izquierdo de color ni sombras difusas.
-- No escribir párrafos en Silkscreen ni texto naranja (`orange`) sobre crema.
+Contraste AA o mejor en todos los pares de texto. Objetivos táctiles de 44px o más. Foco visible de 2px. Las animaciones (entrada del hero, línea de trayectoria, galería, cubo, marquesina) se apagan con `prefers-reduced-motion`.
