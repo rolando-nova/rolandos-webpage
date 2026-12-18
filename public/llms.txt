@@ -3,13 +3,19 @@
 > CEO y fundador de Nova Code (Ciudad de México). En tecnología desde 2010 (TIBCO, Accenture, Uber, Meta y Google). Construye IA para que la gente deje de hacer trabajo repetitivo; con Nova Code lleva empresas de México y LATAM del Excel a la IA.
 
 ## Trayectoria
-- 2024–hoy: CEO y fundador, Nova Code (fundada en octubre de 2024, 19 personas; Partner Revelación Odoo México 2025). IA, desarrollo cloud y transformación digital; alianzas con Google Cloud, NVIDIA y Odoo.
-- 2023–2025: Application Modernization Consultant, Google.
-- 2020–2023: Solutions Architect, Meta.
-- 2018–2020: Technical Account Manager, Uber.
-- 2016–2018: IT Associate Manager y Team Lead, Accenture (alrededor de 120 personas y 12 managers).
-- 2013–2016: Software Engineer, TIBCO Software.
+- Desde 2024: CEO y fundador, Nova Code (fundada en octubre de 2024; 19 personas entre México y Argentina; 8 clientes; Partner Revelación Odoo México 2025). Partner de Google Cloud, Anthropic y Odoo (Silver); miembro de NVIDIA Connect.
+- 2023: Application Modernization Consultant, Google (Apigee: +25% time-to-market; dos grandes retailers a Google Cloud).
+- 2020: Solutions Architect, Meta (+70,000 videos diarios vía API; +60,000 cuentas semanales en Insights).
+- 2018: Technical Account Manager, Uber.
+- 2016: IT Associate Manager y Team Lead, Accenture (alrededor de 120 personas y 12 managers; 60% de 10,000 pruebas automatizadas).
+- 2013: Software Engineer, TIBCO Software (sistema en tiempo real para pozos petroleros, cero caídas).
 - Ingeniería en Sistemas Computacionales, Instituto Politécnico Nacional.
+
+## Charlas
+- Vendemos IA, y un día pagamos dos veces la misma factura
+- Del Excel a la IA: por dónde empezar sin tirar lo que ya funciona
+- De ingeniero en Big Tech a emprendedor
+- Tengo TDAH y aprendo escuchando
 
 ## Enlaces
 - [Perfil](https://SITE_DOMAIN/)

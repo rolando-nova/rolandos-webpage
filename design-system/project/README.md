@@ -33,7 +33,7 @@ Negro, blanco y un solo acento rosa. El negro es el mismo de los retratos de est
 | `accent` | #ff2d6f | #ff2d6f | Botón principal, puntos, cubo |
 | `accent-text` | #c2185b | #ff5c8f | Texto rosa (≥ 5.1:1) |
 
-Ritmo del sitio: portada, historia, highlight reel, TDA, contacto y pie en negro; el resto en blanco. Nunca fondos con degradados multicolor.
+Ritmo del sitio: portada, historia, highlight reel, TDAH, contacto y pie en negro; el resto en blanco. Nunca fondos con degradados multicolor.
 
 ## Tipografía
 
