@@ -228,7 +228,7 @@
       if (!text) return;
       try {
         await navigator.clipboard.writeText(text);
-        btn.textContent = 'Semblanza copiada';
+        btn.textContent = btn.dataset.copied || 'Semblanza copiada';
       } catch {
         btn.textContent = 'Selecciona el texto y cópialo';
       }
