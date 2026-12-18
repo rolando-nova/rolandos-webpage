@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rolando Castañón · Ingeniero, emprendedor y conferencista</title>
-  <meta name="claude:search" content="Perfil público y sitio personal de Rolando Castañón, CEO y fundador de Nova Code. Hero oscuro con retrato, historia que se abre con el scroll, eventos y conferencias, línea de tiempo profesional, reconocimientos, historia personal con TDA, galería, kit de prensa con fotos descargables y contacto. Página tipo portafolio o CV en línea.">
+  <meta name="claude:search" content="Perfil público y sitio personal de Rolando Castañón, CEO y fundador de Nova Code. Hero claro con terminal, retrato con marco tipo videojuego y cubo Rubik, historia que se abre con el scroll, eventos y conferencias, línea de tiempo profesional, reconocimientos, historia personal con TDA, galería, kit de prensa con fotos descargables y contacto. Página tipo portafolio o CV en línea.">
   <meta name="description" content="Rolando Castañón: ingeniero, emprendedor y conferencista. Trece años en TIBCO, Accenture, Uber, Meta y Google; hoy habla de IA aplicada a negocios. Fotos en alta resolución para eventos y prensa.">
-  <meta name="theme-color" content="#040217">
+  <meta name="theme-color" content="#fbf7f0">
   <link rel="canonical" href="/">
 
   <meta property="og:type" content="profile">
@@ -16,12 +16,12 @@
   <meta property="og:locale" content="es_MX">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="brand/mark-32.png" sizes="32x32">
-  <link rel="apple-touch-icon" href="brand/mark-180.png">
+  <link rel="icon" href="brand/cube-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="brand/cube-180.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Onest:wght@300;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Silkscreen&family=Space+Grotesk:wght@500;700&display=swap">
   <link rel="preload" as="image" href="img/portrait-dark-1200.webp" type="image/webp" fetchpriority="high"
         imagesrcset="img/portrait-dark-720.webp 720w, img/portrait-dark-1200.webp 1200w" imagesizes="(min-width: 900px) 45vw, 100vw">
   <link rel="stylesheet" href="styles.css">
@@ -46,7 +46,7 @@
 
   <header class="nav" data-nav>
     <a class="nav__brand" href="#top" aria-label="Rolando Castañón, inicio">
-      <span class="nav__mono" aria-hidden="true">RC</span>
+      <span class="cube" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span>
       <span class="nav__name">Rolando Castañón</span>
     </a>
     <nav aria-label="Secciones">
@@ -58,41 +58,56 @@
         <li><a href="#prensa">Prensa</a></li>
       </ul>
     </nav>
-    <a class="btn btn--primary btn--sm" href="#contacto">Hablemos</a>
+    <span class="btn-wrap"><a class="btn btn--primary btn--sm" href="#contacto">Hablemos</a></span>
   </header>
 
   <main id="top">
     <!-- HERO (ink chrome) -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__wash" aria-hidden="true"></div>
       <div class="hero__grid">
         <div class="hero__copy">
-          <p class="eyebrow eyebrow--inverse">Ingeniero · Emprendedor · Conferencista</p>
+          <p class="eyebrow">Player 1 · Ingeniero, emprendedor y conferencista</p>
           <h1 id="hero-title" class="hero__title" data-split>
-            Llevo empresas del Excel a la <span class="grad-text">IA</span>.
+            Llevo empresas del Excel a la <mark class="hl">IA</mark>.
           </h1>
           <p class="hero__lede">
             Soy Rolando Castañón. Trece años construyendo tecnología dentro de TIBCO, Accenture, Uber, Meta y Google.
             Hoy emprendo, doy conferencias y ayudo a empresas a usar la inteligencia artificial para crecer.
           </p>
           <div class="hero__ctas">
-            <a class="btn btn--primary btn--glow" href="#contacto">Hablemos →</a>
-            <a class="btn btn--ghost-inverse" href="#prensa">Fotos para eventos</a>
+            <span class="btn-wrap"><a class="btn btn--primary" href="#contacto">Hablemos →</a></span>
+            <span class="btn-wrap"><a class="btn" href="#prensa">Fotos para eventos</a></span>
+          </div>
+          <div class="term" role="img" aria-label="Terminal: rolando --whoami responde ingeniero del IPN con 13 años en TIBCO, Accenture, Uber, Meta y Google; rolando --status responde fundador, conferencista y aprendiz por audiolibros.">
+            <div class="term__bar" aria-hidden="true"><i></i><i></i><i></i><b>~/rolando</b></div>
+            <pre class="term__body" aria-hidden="true" data-type><span class="term__prompt">&gt;</span> rolando --whoami
+Ingeniero IPN · 13 años en TIBCO, Accenture, Uber, Meta y Google
+<span class="term__prompt">&gt;</span> rolando --status
+Fundador · conferencista · aprendo con audiolibros<span class="term__cursor"></span></pre>
           </div>
           <ul class="hero__meta" aria-label="Datos rápidos">
-            <li>Ciudad de México</li>
-            <li>Español · English · Português</li>
+            <li class="pixel">CDMX</li>
+            <li class="pixel">ES · EN · PT</li>
+            <li class="pixel pixel--orange">Cubo Rubik</li>
           </ul>
         </div>
         <figure class="hero__photo">
+          <span class="cube cube--scroll hero__cube" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span>
+          <span class="pixel pixel--orange hero__tag hero__tag--a" aria-hidden="true">Player 1</span>
+          <div class="hero__frame">
           <picture>
             <source type="image/webp" srcset="img/portrait-dark-720.webp 720w, img/portrait-dark-1200.webp 1200w" sizes="(min-width: 900px) 45vw, 100vw">
             <img src="img/portrait-dark-1200.jpg" alt="Rolando Castañón con saco azul y los brazos cruzados, sonriendo frente a un fondo oscuro."
                  width="1200" height="1800" fetchpriority="high" decoding="async">
           </picture>
+          </div>
+          <div class="xp hero__hp" aria-hidden="true">
+            <div class="xp__head"><span>Nivel 13</span><span>Años en tecnología</span></div>
+            <div class="xp__bar"><span class="xp__fill" style="--value: 100%"></span></div>
+          </div>
         </figure>
       </div>
-      <div class="marquee" aria-label="Empresas donde he trabajado">
+      <div class="marquee" data-theme="dark" aria-label="Empresas donde he trabajado">
         <div class="marquee__track">
           <span>Google</span><span>Meta</span><span>Uber</span><span>Accenture</span><span>TIBCO</span><span>Nova Code</span>
           <span aria-hidden="true">Google</span><span aria-hidden="true">Meta</span><span aria-hidden="true">Uber</span><span aria-hidden="true">Accenture</span><span aria-hidden="true">TIBCO</span><span aria-hidden="true">Nova Code</span>
@@ -101,18 +116,18 @@
     </section>
 
     <!-- HISTORIA: pinned reveal -->
-    <section id="historia" class="story" aria-labelledby="story-title" data-pin>
+    <section id="historia" class="story" data-theme="dark" aria-labelledby="story-title" data-pin>
       <div class="story__sticky">
         <div class="story__media">
           <picture>
-            <source type="image/webp" srcset="img/standing-720.webp 720w, img/standing-1200.webp 1200w" sizes="100vw">
-            <img src="img/standing-1200.jpg" alt="Rolando Castañón de pie frente a un muro de madera, con saco azul marino y el pin de Nova Code."
+            <source type="image/webp" srcset="img/retrato-oscuro-sonrisa-720.webp 720w, img/retrato-oscuro-sonrisa-1200.webp 1200w" sizes="100vw">
+            <img src="img/retrato-oscuro-sonrisa-1200.jpg" alt="Rolando Castañón sonríe con saco azul marino y las manos juntas, frente a un fondo oscuro."
                  width="1200" height="1800" loading="lazy" decoding="async">
           </picture>
           <div class="story__scrim" aria-hidden="true"></div>
         </div>
         <div class="story__text">
-          <p class="eyebrow eyebrow--inverse">Mi historia</p>
+          <p class="eyebrow eyebrow--inverse">Misión 01 · Mi historia</p>
           <h2 id="story-title" class="h2 h2--inverse">De ingeniero del Politécnico a construir el puente hacia la IA.</h2>
           <p class="story__p">
             Empecé en 2013 escribiendo integraciones en TIBCO. Después lideré equipos de hasta 85 personas en Accenture,
@@ -130,25 +145,25 @@
     <!-- STATS -->
     <section class="stats section" aria-labelledby="stats-title">
       <div class="container">
-        <p class="eyebrow">En números</p>
+        <p class="eyebrow">Misión 02 · En números</p>
         <h2 id="stats-title" class="h2">Lo que cambia cuando la tecnología se alinea con el negocio.</h2>
         <ul class="stats__grid" role="list">
-          <li class="stat reveal">
+          <li class="stat reveal card-frame"><div class="card"><span class="stat__lvl">Nivel 13</span>
             <span class="stat__num" data-count="13" data-suffix="+">13+</span>
             <span class="stat__label">años construyendo tecnología empresarial</span>
-          </li>
-          <li class="stat reveal">
+          </div></li>
+          <li class="stat reveal card-frame"><div class="card"><span class="stat__lvl">Equipo · 85</span>
             <span class="stat__num" data-count="85">85</span>
             <span class="stat__label">personas lideradas en un solo equipo en Accenture</span>
-          </li>
-          <li class="stat reveal">
+          </div></li>
+          <li class="stat reveal card-frame"><div class="card"><span class="stat__lvl">Velocidad · +25%</span>
             <span class="stat__num" data-count="25" data-suffix="%">25%</span>
             <span class="stat__label">más rápido el time-to-market con Apigee en Google</span>
-          </li>
-          <li class="stat reveal">
+          </div></li>
+          <li class="stat reveal card-frame"><div class="card"><span class="stat__lvl">Inversión · $2M</span>
             <span class="stat__num" data-count="2" data-prefix="$" data-suffix="M">$2M</span>
             <span class="stat__label">MXN de inversión levantada para iniciativas de IA</span>
-          </li>
+          </div></li>
         </ul>
       </div>
     </section>
@@ -156,9 +171,9 @@
     <!-- EVENTOS -->
     <section id="eventos" class="events section" aria-labelledby="ev-title">
       <div class="container">
-        <p class="eyebrow">Eventos y conferencias</p>
+        <p class="eyebrow">Misión 03 · Eventos y conferencias</p>
         <h2 id="ev-title" class="h2">En el escenario, contando lo que sí funciona con la IA.</h2>
-        <article class="feature reveal">
+        <div class="feature-frame reveal"><article class="feature" data-theme="dark">
           <figure class="feature__media">
             <picture>
             <source type="image/webp" srcset="img/media-day-escenario-800.webp 800w, img/media-day-escenario-1600.webp 1600w" sizes="(min-width: 1000px) 60vw, 100vw">
@@ -170,9 +185,9 @@
             <h3 class="feature__title">Media Day 2 · International Communication Network</h3>
             <p>“Vendemos IA, y un día pagamos dos veces la misma factura.” Lo que aprendimos al implementar inteligencia artificial, automatización y marketing, contado en tres niveles y sin humo.</p>
           </div>
-        </article>
+        </article></div>
         <ul class="ev-grid" role="list">
-          <li class="ev-card ev-card--video reveal">
+          <li class="card-frame reveal"><div class="card ev-card --video">
             <video controls preload="none" playsinline poster="img/icn-news-poster.jpg" width="1920" height="1080" aria-describedby="icn-desc">
               <source src="video/icn-news-media-day.mp4" type="video/mp4">
               <a href="video/icn-news-media-day.mp4">Descargar la entrevista en video</a>
@@ -180,8 +195,8 @@
             <p class="feature__meta">Entrevista en televisión</p>
             <h3>ICN News Noche</h3>
             <p id="icn-desc">Entrevista sobre IA, automatización y marketing para las empresas, durante Media Day 2.</p>
-          </li>
-          <li class="ev-card reveal">
+          </div></li>
+          <li class="card-frame reveal"><div class="card ev-card ">
             <picture>
             <source type="image/webp" srcset="img/media-day-publico-720.webp 720w, img/media-day-publico-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 100vw">
             <img class="ev-card__img" src="img/media-day-publico-1200.jpg" alt="Rolando habla al público en Media Day 2; en la pantalla, su historia: antes trabajó en Uber y Meta." width="1449" height="2576" loading="lazy" decoding="async">
@@ -189,8 +204,8 @@
             <p class="feature__meta">Conferencia</p>
             <h3>Media Day 2, desde el público</h3>
             <p>De ingeniero en Big Tech a emprendedor: por qué decidí construir mi propia empresa.</p>
-          </li>
-          <li class="ev-card reveal">
+          </div></li>
+          <li class="card-frame reveal"><div class="card ev-card ">
             <picture>
             <source type="image/webp" srcset="img/podcast-duo-720.webp 720w, img/podcast-duo-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 100vw">
             <img class="ev-card__img" src="img/podcast-duo-1200.jpg" alt="Rolando sonriente señalando los micrófonos en el estudio del podcast DUO." width="1932" height="2576" loading="lazy" decoding="async">
@@ -198,8 +213,8 @@
             <p class="feature__meta">Podcast</p>
             <h3>DUO México</h3>
             <p>Invitado para hablar de carrera, tecnología y emprendimiento.</p>
-          </li>
-          <li class="ev-card reveal">
+          </div></li>
+          <li class="card-frame reveal"><div class="card ev-card ">
             <picture>
             <source type="image/webp" srcset="img/media-day-ab-720.webp 720w, img/media-day-ab-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 100vw">
             <img class="ev-card__img" src="img/media-day-ab-1200.jpg" alt="Rolando en el escenario de Media Day 2; en la pantalla, la pregunta “¿Cuál lo escribió una persona y cuál una IA?” con dos opciones, A y B." width="1560" height="2080" loading="lazy" decoding="async">
@@ -207,7 +222,7 @@
             <p class="feature__meta">Dinámica con el público</p>
             <h3>¿Persona o IA?</h3>
             <p>Antes de empezar, un juego de un minuto: el público votaba qué texto escribió una persona y cuál una IA.</p>
-          </li>
+          </div></li>
         </ul>
       </div>
     </section>
@@ -215,42 +230,42 @@
     <!-- TRAYECTORIA -->
     <section id="trayectoria" class="timeline section section--tint" aria-labelledby="tl-title">
       <div class="container">
-        <p class="eyebrow">Trayectoria</p>
+        <p class="eyebrow">Misión 04 · Trayectoria</p>
         <h2 id="tl-title" class="h2">Trece años, seis empresas, una misma pregunta: cómo escalar.</h2>
         <ol class="tl" data-timeline>
           <li class="tl__rail" aria-hidden="true"><span class="tl__progress"></span></li>
-          <li class="tl__item reveal">
-            <span class="tl__when">2025 — hoy</span>
-            <h3 class="tl__role">CEO y fundador <span>· Nova Code</span></h3>
+          <li class="tl__item tl__item--now reveal">
+            <span class="tl__when"><b>Nivel 07</b> · 2025 — hoy</span>
+            <h3 class="tl__role">CEO y fundador <span>· Nova Code<i class="wink" aria-hidden="true"></i></span></h3>
             <p>Fundé mi propia empresa de IA y transformación digital junto con mi esposa y mi hermano. En su primer año, Odoo la nombró Partner Revelación México 2025.</p>
           </li>
           <li class="tl__item reveal">
-            <span class="tl__when">2023 — 2025</span>
+            <span class="tl__when"><b>Nivel 06</b> · 2023 — 2025</span>
             <h3 class="tl__role">Application Modernization Consultant <span>· Google</span></h3>
             <p>Llevé a dos grandes retailers de monolitos a Google Cloud con Cloud Run y Kubernetes. Apigee aceleró su time-to-market 25%; FinOps, BigQuery e IA redujeron su costo de infraestructura.</p>
           </li>
           <li class="tl__item reveal">
-            <span class="tl__when">2020 — 2023</span>
+            <span class="tl__when"><b>Nivel 05</b> · 2020 — 2023</span>
             <h3 class="tl__role">Solutions Architect <span>· Meta</span></h3>
             <p>Impulsé la adopción de las APIs de Insights y Reels con medios y terceros: 70,000 videos diarios más vía API y 60,000 cuentas semanales más consultando Insights.</p>
           </li>
           <li class="tl__item reveal">
-            <span class="tl__when">2018 — 2020</span>
+            <span class="tl__when"><b>Nivel 04</b> · 2018 — 2020</span>
             <h3 class="tl__role">Technical Account Manager <span>· Uber</span></h3>
             <p>Asesor técnico de socios enterprise de Uber Eats: integraciones de catálogo y APIs, lanzamientos con Producto, Ingeniería y Ventas, y CSAT alto de forma sostenida.</p>
           </li>
           <li class="tl__item reveal">
-            <span class="tl__when">2016 — 2018</span>
+            <span class="tl__when"><b>Nivel 03</b> · 2016 — 2018</span>
             <h3 class="tl__role">IT Associate Manager y Team Lead <span>· Accenture</span></h3>
             <p>Dirigí a 85 personas y 8 líderes. Automaticé el 60% de 10,000 scripts de prueba, reduje a la mitad el tiempo de ejecución y migré 30 servidores físicos a AWS.</p>
           </li>
           <li class="tl__item reveal">
-            <span class="tl__when">2013 — 2016</span>
+            <span class="tl__when"><b>Nivel 02</b> · 2013 — 2016</span>
             <h3 class="tl__role">Software Engineer <span>· TIBCO Software</span></h3>
             <p>Integraciones BPM, APIs SOAP con Elasticsearch y un sistema de gestión de pozos petroleros en tiempo real, con cero caídas en producción.</p>
           </li>
           <li class="tl__item reveal">
-            <span class="tl__when">2008 — 2012</span>
+            <span class="tl__when"><b>Nivel 01</b> · 2008 — 2012</span>
             <h3 class="tl__role">Ingeniería en Sistemas Computacionales <span>· IPN</span></h3>
             <p>Instituto Politécnico Nacional, Ciudad de México.</p>
           </li>
@@ -268,7 +283,8 @@
           </picture>
         </figure>
         <div>
-          <p class="eyebrow">Reconocimientos</p>
+          <p class="pixel pixel--orange award__badge">Logro desbloqueado</p>
+          <p class="eyebrow">Misión 05 · Reconocimientos</p>
           <h2 id="aw-title" class="h2 h2--sm">Partner Revelación Odoo México 2025.</h2>
           <p class="lede">El primer gran reconocimiento de la empresa que fundé. Lo comparto con el equipo que lo hizo posible.</p>
         </div>
@@ -276,16 +292,20 @@
     </section>
 
     <!-- TDA -->
-    <section id="tda" class="adhd section" aria-labelledby="adhd-title">
+    <section id="tda" class="adhd section" data-theme="dark" aria-labelledby="adhd-title">
       <div class="container adhd__grid">
         <div>
-          <p class="eyebrow eyebrow--inverse">Neurodivergencia</p>
+          <p class="eyebrow eyebrow--inverse">Misión 06 · Neurodivergencia</p>
           <h2 id="adhd-title" class="h2 h2--inverse">Tengo TDA. Aprendo escuchando.</h2>
         </div>
         <div class="adhd__text">
           <p>No soy bueno leyendo, así que encontré otra forma de aprender.</p>
           <p>Hoy aprendo de negocios con audiolibros y podcasts. Escucho, conecto ideas y las aterrizo en proyectos reales.</p>
           <p>Lo cuento porque a alguien le puede servir: pensar distinto no te impide construir una carrera en tecnología.</p>
+          <div class="xp" aria-hidden="true">
+            <div class="xp__head"><span>Modo escucha</span><span>Activado</span></div>
+            <div class="xp__bar"><span class="xp__fill" style="--value: 100%"></span></div>
+          </div>
         </div>
       </div>
     </section>
@@ -293,7 +313,7 @@
     <!-- PERSONAL -->
     <section id="personal" class="personal section section--tint" aria-labelledby="per-title">
       <div class="container">
-        <p class="eyebrow">Más allá del trabajo</p>
+        <p class="eyebrow">Misión 07 · Más allá del trabajo</p>
         <h2 id="per-title" class="h2">Casado, con dos perritos y socio de mi familia.</h2>
         <div class="personal__grid">
           <div class="personal__text">
@@ -338,6 +358,20 @@
           </picture>
             <figcaption>Marvel Run.</figcaption>
           </figure>
+          <figure class="mosaic__item reveal">
+            <picture>
+            <source type="image/webp" srcset="img/con-mi-hermano-640.webp 640w, img/con-mi-hermano-1000.webp 1000w" sizes="(min-width: 900px) 22vw, 50vw">
+            <img src="img/con-mi-hermano-1000.jpg" alt="Selfie de Rolando con su hermano en un campo verde; los dos sonríen con lentes de sol." width="1000" height="1333" loading="lazy" decoding="async">
+          </picture>
+            <figcaption>Con mi hermano, también mi socio.</figcaption>
+          </figure>
+          <figure class="mosaic__item reveal">
+            <picture>
+            <source type="image/webp" srcset="img/perritos-cama-640.webp 640w, img/perritos-cama-1000.webp 1000w" sizes="(min-width: 900px) 22vw, 50vw">
+            <img src="img/perritos-cama-1000.jpg" alt="Los dos perritos de Rolando, blanco con negro, acostados en una cama." width="1000" height="1333" loading="lazy" decoding="async">
+          </picture>
+            <figcaption>Ellos mandan en casa.</figcaption>
+          </figure>
         </div>
         </div>
       </div>
@@ -346,7 +380,7 @@
     <!-- GALERÍA -->
     <section id="galeria" class="gallery section" aria-labelledby="gal-title">
       <div class="container">
-        <p class="eyebrow">Galería</p>
+        <p class="eyebrow">Misión 08 · Galería</p>
         <h2 id="gal-title" class="h2">Detrás del traje, el mismo ingeniero.</h2>
       </div>
       <div class="gallery__track" role="list" tabindex="0" aria-label="Fotografías, desplázate horizontalmente">
@@ -355,98 +389,119 @@
             <source type="image/webp" srcset="img/retrato-libreta-720.webp 720w, img/retrato-libreta-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/retrato-libreta-1200.jpg" alt="Rolando riendo a carcajadas con una libreta abierta, camisa blanca, frente a un muro de madera." width="1200" height="1800" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Aprender es lo que más disfruto.</figcaption>
+          <figcaption data-n="01">Aprender es lo que más disfruto.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/capadocia-retrato-720.webp 720w, img/capadocia-retrato-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/capadocia-retrato-1200.jpg" alt="Rolando sonríe al amanecer con decenas de globos aerostáticos detrás." width="1200" height="1600" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Capadocia, al amanecer.</figcaption>
+          <figcaption data-n="02">Capadocia, al amanecer.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/capadocia-globo-720.webp 720w, img/capadocia-globo-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/capadocia-globo-1200.jpg" alt="Un globo aerostático con tulipanes pintados vuela sobre los valles de Capadocia." width="1200" height="1600" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Ver todo desde arriba.</figcaption>
+          <figcaption data-n="03">Ver todo desde arriba.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/montserrat-teleferico-720.webp 720w, img/montserrat-teleferico-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/montserrat-teleferico-1200.jpg" alt="Teleférico amarillo suspendido sobre un precipicio de roca y bosque entre la niebla." width="1200" height="1600" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Montserrat.</figcaption>
+          <figcaption data-n="04">Montserrat.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/montserrat-nubes-720.webp 720w, img/montserrat-nubes-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/montserrat-nubes-1200.jpg" alt="Mar de nubes bajo un acantilado de roca, con el sol en lo alto." width="1200" height="1600" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Por encima de las nubes.</figcaption>
+          <figcaption data-n="05">Por encima de las nubes.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/casual-640.webp 640w, img/casual-853.webp 853w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/casual-853.jpg" alt="Rolando con playera morada que dice “No es magia, es JavaScript”, sonriendo con su teléfono en la mano." width="853" height="1280" loading="lazy" decoding="async">
           </picture>
-          <figcaption>No es magia, es JavaScript.</figcaption>
+          <figcaption data-n="06">No es magia, es JavaScript.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/retrato-saco-720.webp 720w, img/retrato-saco-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/retrato-saco-1200.jpg" alt="Rolando con saco azul marino ajustándose el puño de la camisa, frente a un muro de madera." width="1200" height="1800" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Estrategia con los pies en la tierra.</figcaption>
+          <figcaption data-n="07">Estrategia con los pies en la tierra.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/cumpleanos-640.webp 640w, img/cumpleanos-1000.webp 1000w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/cumpleanos-1000.jpg" alt="Rolando sonriendo con un cupcake con una vela encendida." width="1000" height="1333" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Un año más, mismas ganas.</figcaption>
+          <figcaption data-n="08">Un año más, mismas ganas.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/cupcakes-nova-640.webp 640w, img/cupcakes-nova-1000.webp 1000w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/cupcakes-nova-1000.jpg" alt="Caja de cupcakes con el logo de Nova Code impreso en cada uno." width="1000" height="1333" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Celebrar en equipo.</figcaption>
+          <figcaption data-n="09">Celebrar en equipo.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/google-g28-640.webp 640w, img/google-g28-1000.webp 1000w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/google-g28-1000.jpg" alt="Pared de la oficina de Google México con un Android vestido de mariachi, el número 28 y un pastel de cumpleaños." width="1000" height="1333" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Google México cumple 28.</figcaption>
+          <figcaption data-n="10">Google México cumple 28.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/google-playera-640.webp 640w, img/google-playera-1000.webp 1000w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/google-playera-1000.jpg" alt="Retrato de Rolando sonriendo con los brazos cruzados y una playera de Google." width="1000" height="1333" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Mis años en Google.</figcaption>
+          <figcaption data-n="11">Mis años en Google.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/meta-regalo-640.webp 640w, img/meta-regalo-1000.webp 1000w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/meta-regalo-1000.jpg" alt="Rolando con una playera de Facebook y una caja de regalo en la mano." width="1000" height="1333" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Mis años en Meta.</figcaption>
+          <figcaption data-n="12">Mis años en Meta.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/adcademy-640.webp 640w, img/adcademy-1000.webp 1000w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/adcademy-1000.jpg" alt="Rolando platica afuera de un teatro, junto a un banner de Adcademy." width="1000" height="1333" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Juez en los hackathons de Adcademy: Puebla 2025 y CDMX 2026.</figcaption>
+          <figcaption data-n="13">Juez en los hackathons de Adcademy: Puebla 2025 y CDMX 2026.</figcaption>
         </figure>
         <figure class="shot" role="listitem">
           <picture>
             <source type="image/webp" srcset="img/nvidia-hermano-640.webp 640w, img/nvidia-hermano-1000.webp 1000w" sizes="(min-width: 900px) 30vw, 75vw">
             <img src="img/nvidia-hermano-1000.jpg" alt="Rolando y su hermano sonríen frente a un stand de NVIDIA GeForce RTX, cada uno con una caja en la mano." width="1000" height="1333" loading="lazy" decoding="async">
           </picture>
-          <figcaption>Con mi hermano y socio, en un evento de NVIDIA.</figcaption>
+          <figcaption data-n="14">Con mi hermano y socio, en un evento de NVIDIA.</figcaption>
+        </figure>
+        <figure class="shot" role="listitem">
+          <picture>
+            <source type="image/webp" srcset="img/capadocia-canasta-640.webp 640w, img/capadocia-canasta-1000.webp 1000w" sizes="(min-width: 900px) 28vw, 75vw">
+            <img src="img/capadocia-canasta-1000.jpg" alt="Canasta de un globo aerostático lista para despegar al amanecer en Capadocia." width="1000" height="1333" loading="lazy" decoding="async">
+          </picture>
+          <figcaption data-n="15">Antes de despegar.</figcaption>
+        </figure>
+        <figure class="shot" role="listitem">
+          <picture>
+            <source type="image/webp" srcset="img/sagrada-familia-636.webp 636w" sizes="(min-width: 900px) 28vw, 75vw">
+            <img src="img/sagrada-familia-636.jpg" alt="Interior de la Sagrada Familia en Barcelona, con la luz de los vitrales sobre las columnas." width="636" height="848" loading="lazy" decoding="async">
+          </picture>
+          <figcaption data-n="16">Sagrada Familia, Barcelona.</figcaption>
+        </figure>
+        <figure class="shot" role="listitem">
+          <picture>
+            <source type="image/webp" srcset="img/stand-nova-640.webp 640w, img/stand-nova-1000.webp 1000w" sizes="(min-width: 900px) 28vw, 75vw">
+            <img src="img/stand-nova-1000.jpg" alt="Stand de Nova Code en una expo, con el mensaje “Con Odoo y Nova la IA trabaja para ti”." width="1000" height="1333" loading="lazy" decoding="async">
+          </picture>
+          <figcaption data-n="17">Nuestro stand en expo.</figcaption>
         </figure>
       </div>
     </section>
@@ -455,7 +510,7 @@
     <section class="creds section" aria-labelledby="creds-title">
       <div class="container creds__grid">
         <div>
-          <p class="eyebrow">Credenciales</p>
+          <p class="eyebrow">Misión 09 · Credenciales</p>
           <h2 id="creds-title" class="h2 h2--sm">Certificado en lo que recomiendo.</h2>
         </div>
         <div>
@@ -484,20 +539,16 @@
     <!-- PRENSA -->
     <section id="prensa" class="kit section section--tint" aria-labelledby="kit-title">
       <div class="container">
-        <p class="eyebrow">Kit de prensa</p>
+        <p class="eyebrow">Misión 10 · Kit de prensa</p>
         <h2 id="kit-title" class="h2">Fotos para eventos, en resolución completa.</h2>
         <p class="lede">Si me invitas a tu evento, podcast o medio, descarga lo que necesites. Puedes usar estas fotos y esta semblanza libremente para promocionar mi participación.</p>
         <div class="kit__actions">
-          <a class="btn btn--primary" href="descargas/rolando-castanon-fotos.zip" download>Descargar todas (ZIP, 23.2 MB)</a>
+          <span class="btn-wrap"><a class="btn btn--primary" href="descargas/rolando-castanon-fotos.zip" download>Descargar todas (ZIP, 21.0 MB)</a></span>
         </div>
         <ul class="kit__grid" role="list">
           <li class="kit__item">
             <img src="img/portrait-dark-720.jpg" alt="" width="720" height="1080" loading="lazy" decoding="async">
             <a class="kit__dl" href="descargas/rolando-castanon-retrato-fondo-oscuro.jpg" download>Retrato, fondo oscuro<span>JPG · 3072 × 4608 px · 3.6 MB</span></a>
-          </li>
-          <li class="kit__item">
-            <img src="img/standing-720.jpg" alt="" width="720" height="1080" loading="lazy" decoding="async">
-            <a class="kit__dl" href="descargas/rolando-castanon-retrato-de-pie.jpg" download>Retrato de pie<span>JPG · 2000 × 3000 px · 1.3 MB</span></a>
           </li>
           <li class="kit__item">
             <img src="img/retrato-saco-720.jpg" alt="" width="720" height="1080" loading="lazy" decoding="async">
@@ -526,10 +577,6 @@
           <li class="kit__item">
             <img src="img/retrato-casual-libreta-640.jpg" alt="" width="640" height="960" loading="lazy" decoding="async">
             <a class="kit__dl" href="descargas/rolando-castanon-retrato-casual-libreta.jpg" download>Casual, con libreta<span>JPG · 1536 × 2304 px · 1.1 MB</span></a>
-          </li>
-          <li class="kit__item">
-            <img src="img/retrato-saco-bolsillos-640.jpg" alt="" width="640" height="960" loading="lazy" decoding="async">
-            <a class="kit__dl" href="descargas/rolando-castanon-retrato-saco-bolsillos.jpg" download>Saco, manos en bolsillos<span>JPG · 1536 × 2304 px · 945 KB</span></a>
           </li>
           <li class="kit__item">
             <img src="img/retrato-saco-solapas-640.jpg" alt="" width="640" height="960" loading="lazy" decoding="async">
@@ -596,18 +643,18 @@
             <a class="kit__dl" href="descargas/rolando-castanon-odoo-partner-revelacion.jpg" download>Premio Odoo 2025<span>JPG · 1512 × 2016 px · 693 KB</span></a>
           </li>
         </ul>
-        <div class="bio">
+        <div class="bio card-frame"><div class="card">
           <h3 class="bio__title">Semblanza corta</h3>
           <p id="bio-text">Rolando Castañón es ingeniero en Sistemas Computacionales por el Instituto Politécnico Nacional y emprendedor en inteligencia artificial. Durante trece años construyó tecnología en TIBCO, Accenture, Uber, Meta y Google, donde llevó a grandes empresas a la nube. En 2025 fundó Nova Code, nombrada Partner Revelación de Odoo México 2025. Es Google Professional Cloud Architect y FinOps Certified Practitioner, y da conferencias sobre IA aplicada a negocios, automatización y marketing.</p>
-          <button class="btn btn--sm btn--outline" type="button" data-copy="bio-text" aria-live="polite">Copiar semblanza</button>
-        </div>
+          <span class="btn-wrap"><button class="btn btn--sm" type="button" data-copy="bio-text" aria-live="polite">Copiar semblanza</button></span>
+        </div></div>
       </div>
     </section>
 
     <!-- QUOTE -->
     <section class="quote section" aria-label="Filosofía">
       <div class="container">
-        <span class="gradient-bar" aria-hidden="true"></span>
+        <span class="stairs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         <blockquote class="quote__text reveal">
           La tecnología solo cumple su verdadero propósito cuando genera valor comercial tangible
           y, al mismo tiempo, abre oportunidades para el desarrollo humano.
@@ -617,21 +664,22 @@
 
     <!-- CTA (one ink content block) -->
     <section id="contacto" class="cta" aria-labelledby="cta-title">
-      <div class="cta__inner">
-        <p class="eyebrow eyebrow--inverse">Contacto</p>
+      <div class="cta__inner" data-theme="dark">
+        <span class="cube cube--scroll cta__cube" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span>
+        <p class="eyebrow eyebrow--inverse">Misión 11 · Contacto</p>
         <h2 id="cta-title" class="h2 h2--inverse">¿Organizas un evento? Hablemos.</h2>
         <p class="cta__lede">Conferencias, podcasts, paneles o una buena conversación sobre tecnología y negocios.</p>
         <div class="cta__actions">
-          <a class="btn btn--primary" href="https://www.linkedin.com/in/rcastanonm/" rel="noopener me">Conectar en LinkedIn →</a>
-          <a class="btn btn--ghost-inverse" href="mailto:rolando@novacode.io">Escríbeme</a>
+          <span class="btn-wrap"><a class="btn btn--primary" href="https://www.linkedin.com/in/rcastanonm/" rel="noopener me">Conectar en LinkedIn →</a></span>
+          <span class="btn-wrap"><a class="btn" href="mailto:rolando@novacode.io">Escríbeme</a></span>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer class="footer" data-theme="dark">
     <div class="container footer__row">
-      <p class="footer__sig"><span class="nav__mono" aria-hidden="true">RC</span> Rolando Castañón</p>
+      <p class="footer__sig"><span class="cube" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span> Rolando Castañón</p>
       <ul class="footer__social" aria-label="Redes">
         <li><a href="https://www.linkedin.com/in/rcastanonm/" rel="noopener me">LinkedIn</a></li>
         <li><a href="https://novacode.io" rel="noopener">novacode.io</a></li>
