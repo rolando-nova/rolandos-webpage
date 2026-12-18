@@ -172,6 +172,34 @@
     });
   }
 
+  // Easter egg: escribe "rubik" (o el código Konami) y el cubo se resuelve
+  const toast = document.querySelector('[data-toast]');
+  const heroCube = document.querySelector('.hero .wcube');
+  const KONAMI = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+  let typed = ''; let keys = []; let toastTimer;
+  const solve = () => {
+    if (!toast) return;
+    if (heroCube) {
+      heroCube.classList.remove('is-solved', 'is-solving');
+      void heroCube.offsetWidth;
+      heroCube.classList.add('is-solving');
+      setTimeout(() => heroCube.classList.add('is-solved'), reduce ? 0 : 1500);
+    }
+    toast.innerHTML = '<span>Cubo resuelto. ¿Uno de verdad, en tu evento?</span><a href="#contacto">Rétame →</a>';
+    toast.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('is-on'), 6000);
+  };
+  addEventListener('keydown', (ev) => {
+    if (ev.target.closest('input, textarea, [contenteditable]')) return;
+    typed = (typed + ev.key.toLowerCase()).slice(-5);
+    keys = [...keys, ev.key.length === 1 ? ev.key.toLowerCase() : ev.key].slice(-10);
+    if (typed === 'rubik' || keys.join() === KONAMI.join()) solve();
+  });
+
+  // Para quien abre la consola
+  console.log('%c⬢ Rolando Castañón%c\n¿Lees el código fuente? Hablemos: https://www.linkedin.com/in/rcastanonm/\nTip: escribe "rubik" en la página.', 'font: 600 16px system-ui; color: #ff2d6f', 'font: 12px ui-monospace, monospace; color: inherit');
+
   // Marquee: pause when off screen or tab hidden
   const marquee = document.querySelector('.marquee');
   if (marquee && 'IntersectionObserver' in window) {
