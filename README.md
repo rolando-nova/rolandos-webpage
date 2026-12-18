@@ -50,7 +50,7 @@ de un perfil personal entra en la capa gratuita de Cloud Run.
 | Probar la imagen Docker y las cabeceras de nginx (no había Docker al construirlo) | Quien despliegue |
 | Legal: agregar al contrato de empleados una cláusula de uso de imagen. Hasta tenerla, las fotos de grupo (cena del equipo, Google, Media Day con otros ponentes) no se publican | Rolando / Abogados |
 | Subtítulos (`.vtt`) para la entrevista de ICN News | Quien tenga la transcripción |
-| Versiones en mayor resolución de `retrato-formal`, `retrato-casual` y `marvel-run` (hoy de 853 a 1,000 px) | Rolando |
+| Versión en mayor resolución de `marvel-run` (hoy 1,000 px) | Rolando |
 
 ## Notas de marca
 
