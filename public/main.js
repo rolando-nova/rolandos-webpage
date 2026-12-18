@@ -127,6 +127,45 @@
     update();
   }
 
+  // Highlight reel: el scroll vertical mueve las fotos de lado (sección fijada)
+  const reel = document.querySelector('[data-reel]');
+  if (reel && !reduce) {
+    const rtrack = reel.querySelector('.reel__track');
+    const rcount = reel.querySelector('[data-reel-count]');
+    const rbar = reel.querySelector('[data-reel-bar]');
+    const ritems = [...rtrack.children];
+    reel.classList.add('reel--pinned');
+    let dist = 0; let rticking = false;
+    const measure = () => {
+      dist = Math.max(0, rtrack.scrollWidth - innerWidth);
+      reel.style.setProperty('--reel-h', `${dist + innerHeight}px`);
+    };
+    const rupdate = () => {
+      rticking = false;
+      const top = reel.getBoundingClientRect().top;
+      const p = dist ? Math.max(0, Math.min(1, -top / dist)) : 0;
+      rtrack.style.setProperty('--rx', (p * dist).toFixed(1));
+      rbar.style.setProperty('--rp', p.toFixed(4));
+      const idx = Math.min(ritems.length, Math.floor(p * ritems.length) + 1);
+      rcount.textContent = String(idx).padStart(2, '0');
+    };
+    const ronScroll = () => { if (!rticking) { rticking = true; requestAnimationFrame(rupdate); } };
+    measure(); rupdate();
+    addEventListener('resize', () => { measure(); rupdate(); });
+    ritems.forEach((f) => f.querySelector('img')?.addEventListener('load', () => { measure(); rupdate(); }));
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) { addEventListener('scroll', ronScroll, { passive: true }); rupdate(); }
+      else removeEventListener('scroll', ronScroll);
+    }).observe(reel);
+    // Teclado: con foco en la franja, las flechas avanzan una foto
+    rtrack.addEventListener('keydown', (ev) => {
+      if (ev.key !== 'ArrowRight' && ev.key !== 'ArrowLeft') return;
+      ev.preventDefault();
+      const step = dist / Math.max(1, ritems.length - 1);
+      scrollBy({ top: ev.key === 'ArrowRight' ? step : -step, behavior: 'smooth' });
+    });
+  }
+
   // Nav: mark the section in view
   const links = [...document.querySelectorAll('.nav__links a')];
   const sections = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
