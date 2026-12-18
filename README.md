@@ -5,12 +5,14 @@ Sitio estático (HTML, CSS y JS sin dependencias) servido con nginx en Cloud Run
 ## Estructura
 
 ```
-src/            el sitio (todo lo que se publica)
+public/         el sitio (todo lo que se publica)
+  descargas/    fotos en resolución completa y ZIP para eventos y prensa
+  video/        entrevista de ICN News (H.264)
   index.html    contenido y SEO (Open Graph, JSON-LD Person)
   styles.css    estilos con los tokens del Nova Code Design System
   main.js       animaciones: título por palabras, reveal, historia fija, contadores
   img/          fotos en WebP + JPEG (dos tamaños cada una) y og.jpg 1200×630
-  brand/        logo oficial de Nova Code (SVG) y favicon
+  brand/        favicon
   robots.txt · sitemap.xml · llms.txt
 deploy/         nginx.conf, cabeceras de seguridad y deploy.sh
 Dockerfile      nginx-unprivileged en el puerto 8080
@@ -46,6 +48,9 @@ de un perfil personal entra en la capa gratuita de Cloud Run.
 | Presupuesto con alertas en el proyecto de GCP (política FinOps) | Rolando / Finanzas |
 | Lighthouse móvil sobre la URL desplegada (LCP, INP, CLS) | Quien despliegue |
 | Probar la imagen Docker y las cabeceras de nginx (no había Docker al construirlo) | Quien despliegue |
+| Legal: agregar al contrato de empleados una cláusula de uso de imagen. Hasta tenerla, las fotos de grupo (cena del equipo, Google, Media Day con otros ponentes) no se publican | Rolando / Abogados |
+| Subtítulos (`.vtt`) para la entrevista de ICN News | Quien tenga la transcripción |
+| Versiones en mayor resolución de `retrato-formal`, `retrato-casual` y `marvel-run` (hoy de 853 a 1,000 px) | Rolando |
 
 ## Notas de marca
 

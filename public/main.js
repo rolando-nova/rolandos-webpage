@@ -141,4 +141,20 @@
       track.scrollBy({ left: ev.key === 'ArrowRight' ? step : -step, behavior: reduce ? 'auto' : 'smooth' });
     });
   }
+
+  // Press kit: copy the short bio
+  document.querySelectorAll('[data-copy]').forEach((btn) => {
+    const label = btn.textContent;
+    btn.addEventListener('click', async () => {
+      const text = document.getElementById(btn.dataset.copy)?.textContent.trim();
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = 'Semblanza copiada';
+      } catch {
+        btn.textContent = 'Selecciona el texto y cópialo';
+      }
+      setTimeout(() => { btn.textContent = label; }, 2400);
+    });
+  });
 })();
