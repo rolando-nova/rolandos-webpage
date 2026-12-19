@@ -51,6 +51,10 @@ de un perfil personal entra en la capa gratuita de Cloud Run.
 | Legal: agregar al contrato de empleados una cláusula de uso de imagen. Hasta tenerla, las fotos de grupo (cena del equipo, Google, Media Day con otros ponentes) no se publican | Rolando / Abogados |
 | Subtítulos (`.vtt`) para la entrevista de ICN News | Quien tenga la transcripción |
 | Versión en mayor resolución de `marvel-run` (hoy 1,000 px) | Rolando |
+| Confirmar si existe una alianza formal con Anthropic (programa y nivel). El sitio ya no la menciona; volver a agregarla solo con nombre verificable | Rolando |
+| Video de 2–3 min con lo mejor de la conferencia de Media Day 2 y testimonio de 2 líneas del organizador (ICN) | Rolando |
+| Confirmar los derechos para redistribuir la entrevista de ICN News que se puede descargar | Rolando |
+| Opcional: correo dedicado para booking (p. ej. eventos@) en lugar del correo personal | Rolando |
 
 ## Notas de marca
 
