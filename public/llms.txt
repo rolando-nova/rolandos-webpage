@@ -3,7 +3,7 @@
 > CEO y fundador de Nova Code (Ciudad de México). En tecnología desde 2010 (TIBCO, Accenture, Uber, Meta y Google). Construye IA para que la gente deje de hacer trabajo repetitivo; con Nova Code lleva empresas de México y LATAM del Excel a la IA.
 
 ## Trayectoria
-- Desde 2024: CEO y fundador, Nova Code (fundada en octubre de 2024; 19 personas entre México y Argentina; Partner Revelación Odoo México 2025). Partner de Google Cloud y Odoo (Silver); miembro de NVIDIA Connect.
+- Desde 2024: CEO y fundador, Nova Code (fundada en octubre de 2024; 19 personas entre México y Argentina; Partner Revelación Odoo México 2025). Partner de Google Cloud y Odoo (Silver); miembro de la Claude Partner Network de Anthropic y de NVIDIA Connect.
 - 2023: Application Modernization Consultant, Google (Apigee: +25% time-to-market; dos grandes retailers a Google Cloud).
 - 2020: Solutions Architect, Meta (+70,000 videos diarios adicionales vía API; +60,000 cuentas semanales adicionales en Insights).
 - 2018: Technical Account Manager, Uber.
@@ -20,7 +20,14 @@
 ## Para organizadores
 - Formatos: keynote, panel, charla informal, podcast y taller.
 - Idiomas: español, inglés y portugués.
-- Contacto para eventos: rolando@novacode.io
+- Contacto para eventos: andrea@novacode.io (agenda de eventos)
+
+## Eventos
+- 2026: Conferencia magistral en Media Day 2 (International Communication Network, Honduras) y entrevista en ICN News Noche.
+- 2026: Odoo Day 2026.
+- 2025 y 2026: eventos de Google News, con Marktube; Hackathon CDMX; Hackathon Puebla.
+- 2025: México IA+ 2025; Odoo Community Days 2025.
+- Podcast DUO México. Jurado en los hackathons de Adcademy.
 
 ## Enlaces
 - [Perfil](https://SITE_DOMAIN/)
