@@ -546,7 +546,7 @@ p { margin: 0; text-wrap: pretty; }
 .wcube.is-solved .wcube__face i { background: color-mix(in srgb, var(--accent) 55%, transparent); border-color: var(--accent); transition: background-color 400ms ease; }
 .toast {
   position: fixed; left: 50%; bottom: 24px; z-index: 90; transform: translate(-50%, 16px); opacity: 0; pointer-events: none;
-  display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 32px); padding: 14px 18px; border-radius: var(--radius-md);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; width: max-content; max-width: calc(100vw - 32px); padding: 14px 18px; border-radius: var(--radius-md);
   background: var(--surface-card); color: var(--ink); border: 1px solid var(--line);
   font: 400 14px/1.4 var(--font-mono); transition: opacity 300ms ease, transform 400ms var(--ease-out);
 }
@@ -611,3 +611,7 @@ p { margin: 0; text-wrap: pretty; }
 .ev-list li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .ev-list__when { font: 400 13px/1.4 var(--font-mono); color: var(--accent-text); }
 .ev-list b { font-weight: 500; font-size: 17px; line-height: 1.4; }
+
+/* Cubo de la portada: se resuelve al tocarlo (celular) o con Enter */
+.wcube--tap { pointer-events: auto; cursor: pointer; -webkit-tap-highlight-color: transparent; border-radius: 12px; }
+.wcube--tap:focus-visible { outline-offset: 8px; }

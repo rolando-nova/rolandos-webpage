@@ -172,7 +172,7 @@
     });
   }
 
-  // Easter egg: escribe "rubik" (o el código Konami) y el cubo se resuelve
+  // Easter egg: escribe "rubik" (o el código Konami), o toca el cubo de la portada, y el cubo se resuelve
   const toast = document.querySelector('[data-toast]');
   const heroCube = document.querySelector('.hero .wcube');
   const KONAMI = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
@@ -196,9 +196,16 @@
     keys = [...keys, ev.key.length === 1 ? ev.key.toLowerCase() : ev.key].slice(-10);
     if (typed === 'rubik' || keys.join() === KONAMI.join()) solve();
   });
+  // En celular no hay teclado: el cubo de la portada se resuelve al tocarlo
+  if (heroCube) {
+    heroCube.addEventListener('click', solve);
+    heroCube.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); solve(); }
+    });
+  }
 
   // Para quien abre la consola
-  console.log('%c⬢ Rolando Castañón%c\n¿Lees el código fuente? Hablemos: https://www.linkedin.com/in/rcastanonm/\nTip: escribe "rubik" en la página.', 'font: 600 16px system-ui; color: #ff2d6f', 'font: 12px ui-monospace, monospace; color: inherit');
+  console.log('%c⬢ Rolando Castañón%c\n¿Lees el código fuente? Hablemos: https://www.linkedin.com/in/rcastanonm/\nTip: escribe "rubik" en la página o toca el cubo.', 'font: 600 16px system-ui; color: #ff2d6f', 'font: 12px ui-monospace, monospace; color: inherit');
 
   // Marquee: pause when off screen or tab hidden
   const marquee = document.querySelector('.marquee');
