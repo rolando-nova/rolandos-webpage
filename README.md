@@ -53,6 +53,9 @@ de un perfil personal entra en la capa gratuita de Cloud Run.
 | Versión en mayor resolución de `marvel-run` (hoy 1,000 px) | Rolando |
 | Video de 2–3 min con lo mejor de la conferencia de Media Day 2 y testimonio de 2 líneas del organizador (ICN) | Rolando |
 | Pedir por escrito a ICN la confirmación de que se puede redistribuir la entrevista (hay autorización verbal) | Rolando |
+| Logo de Google News Initiative: Google exige aprobación de su equipo de marca. Pedirla a través del contacto de Google/Marktube; mientras tanto va como texto | Rolando |
+| Logo de ICN: el manual de identidad que compartió ICN es confidencial (para la demo de RR. HH.). Pedir permiso y archivo para usarlo en el sitio | Rolando / Vladimir |
+| Confirmar el uso de logos con Adcademy y México IA+ (se tomaron de sus sitios oficiales; el de Adcademy se pasó a blanco para el fondo oscuro) | Rolando |
 
 ## Notas de marca
 

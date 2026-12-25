@@ -459,7 +459,7 @@ p { margin: 0; text-wrap: pretty; }
   transition-delay: calc(var(--i, 0) * 80ms);
 }
 
-.stats, .talks, .timeline, .gallery, .creds, .events, .award, .personal, .kit { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+.stats, .sig, .events, .org, .kit { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 
 /* ---------- HIGHLIGHT REEL (oscuro): fotos de eventos que avanzan de lado con el scroll ---------- */
 .reel { position: relative; padding-block: var(--web-section-y); overflow-x: clip; }
@@ -638,6 +638,13 @@ p { margin: 0; text-wrap: pretty; }
 
 /* ---------- ESCENARIOS ---------- */
 .ev-card--text { display: flex; flex-direction: column; justify-content: flex-end; min-height: 220px; background: var(--surface-card); }
-.sponsors { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink-muted); font-size: 16px; }
-.sponsors b { color: var(--ink); font-weight: 500; }
 .story__p.story__p--small { font: 400 13px/1.6 var(--font-mono); }
+
+/* ---------- LOGOS: jurado y patrocinios ---------- */
+.logos { margin-top: 32px; padding: clamp(24px, 4vw, 40px); border-radius: var(--radius-lg); }
+.logos__title { margin: 0 0 24px; font: 400 12px/1.4 var(--font-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); }
+.logos__grid { margin: 0; padding: 0; display: grid; gap: 28px 40px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.logos__item { list-style: none; display: grid; align-content: start; gap: 14px; }
+.logos__item img { height: var(--h, 36px); width: auto; max-width: 100%; justify-self: start; }
+.logos__item p { margin: 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.5; color: var(--ink-muted); }
+.logos__item b { color: var(--ink); font-weight: 500; }

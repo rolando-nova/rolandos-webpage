@@ -26,11 +26,12 @@
 ### En escenario
 - 02/12/2026: Conferencia magistral en Media Day 2 (International Communication Network, Honduras), con la dinámica en vivo "¿Persona o IA?", y entrevista en ICN News Noche.
 - 2025 y 2026: Ponente en sesiones de Google News con Marktube, para 15 medios de LATAM y más de 60 participantes.
-- 2025 y 2026: Juez en los hackathons de Adcademy (Puebla y CDMX): 20 proyectos y 50 alumnos en dos ediciones.
+- 2025 y 2026: Juez del HackADton de Adcademy (Puebla y CDMX): 20 proyectos y 50 alumnos en dos ediciones.
 - Invitado al podcast DUO México.
 
 ### Con Nova Code como patrocinador
-- Odoo Day 2026, Odoo Community Days 2025 y México IA+ 2025.
+- México IA+ 2025 (patrocinio Bronce; más de 9,825 participantes en Expo Santa Fe).
+- Odoo Day 2026 y Odoo Community Days 2025.
 
 ## Enlaces
 - [Perfil](https://SITE_DOMAIN/)
