@@ -23,11 +23,14 @@
 - Contacto para eventos: andrea@novacode.io (agenda de eventos)
 
 ## Eventos
-- 2026: Conferencia magistral en Media Day 2 (International Communication Network, Honduras) y entrevista en ICN News Noche.
-- 2026: Odoo Day 2026.
-- 2025 y 2026: eventos de Google News, con Marktube; Hackathon CDMX; Hackathon Puebla.
-- 2025: México IA+ 2025; Odoo Community Days 2025.
-- Podcast DUO México. Jurado en los hackathons de Adcademy.
+### En escenario
+- 02/12/2026: Conferencia magistral en Media Day 2 (International Communication Network, Honduras), con la dinámica en vivo "¿Persona o IA?", y entrevista en ICN News Noche.
+- 2025 y 2026: Ponente en sesiones de Google News con Marktube, para 15 medios de LATAM y más de 60 participantes.
+- 2025 y 2026: Juez en los hackathons de Adcademy (Puebla y CDMX): 20 proyectos y 50 alumnos en dos ediciones.
+- Invitado al podcast DUO México.
+
+### Con Nova Code como patrocinador
+- Odoo Day 2026, Odoo Community Days 2025 y México IA+ 2025.
 
 ## Enlaces
 - [Perfil](https://SITE_DOMAIN/)
