@@ -9,7 +9,7 @@
 - 2018: Technical Account Manager, Uber.
 - 2016: IT Associate Manager y Team Lead, Accenture (alrededor de 120 personas y 12 managers; 60% de 10,000 pruebas automatizadas).
 - 2013: Software Engineer, TIBCO Software (sistema en tiempo real para pozos petroleros, cero caídas).
-- Ingeniería en Sistemas Computacionales, Instituto Politécnico Nacional.
+- Ingeniería en Sistemas Computacionales, Instituto Politécnico Nacional (premios de Excelencia Académica).
 
 ## Charlas
 - Vendemos IA, y un día pagamos dos veces la misma factura (keynote 30–45 min; directivos, PyME, marketing)
