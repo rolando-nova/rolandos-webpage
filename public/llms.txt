@@ -28,7 +28,8 @@
 ### En escenario
 - 02/12/2026: Conferencia magistral en Media Day 2 (International Communication Network, Honduras), con la dinámica en vivo "¿Persona o IA?", y entrevista en ICN News Noche.
 - 25/11/2026: Masterclass "Recupera 10 horas a la semana con IA" en DS Conecta+, para ADISTEM (70 participantes de marketing de agencias automotrices).
-- 2025 y 2026: Ponente en sesiones de Google News con Marktube, para 15 medios de LATAM y más de 60 participantes.
+- 2025: Ponente en AI Media Lab (Google News Initiative, con Marktube): 157 medios de 5 países de LATAM, NPS del programa 82.4. Ahí dio "El chatbot espera, el LLM asiste, el agente ejecuta".
+- 2026: Ponente en AI News Business (Google News Initiative, con Marktube), programa para 80 medios de 6 países: sesión de fundamentos estratégicos de IA para directivos, y para ingenieros las sesiones de Cloud & FinOps y el taller de agentes con ADK.
 - 2025 y 2026: Juez del HackADton de Adcademy (Puebla y CDMX): 20 proyectos y 50 alumnos en dos ediciones.
 - Invitado al podcast DUO México.
 - Como Solutions Architect en Meta: taller de Instagram Insights API y Facebook para desarrolladores en Media Party, Buenos Aires (40 participantes).

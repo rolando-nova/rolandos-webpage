@@ -671,3 +671,56 @@ p { margin: 0; text-wrap: pretty; }
 @media (max-width: 520px) { .workshops__media { grid-template-columns: minmax(0, 1fr); } .workshops__media video { max-width: 280px; } }
 .ev-card__img--wide { aspect-ratio: 4 / 3; object-fit: cover; object-position: 0% 50%; }
 .ev-grid > .ev-card--text:last-child { grid-column: 1 / -1; min-height: 0; }
+
+/* ===== v4 · más visual, menos texto ===== */
+.kicker { margin: 0 0 16px; font-size: 15px; font-weight: 500; color: var(--accent-text); }
+.h2--sm + .slides__grid, .events .h2--sm { margin-top: 0; }
+.slides .h2, .org .h2, .kit .h2 { margin-bottom: clamp(28px, 4vw, 48px); }
+
+/* Franja de logos */
+.trust { border-block: 1px solid var(--line); padding-block: clamp(22px, 3vw, 32px); background: var(--surface-100); }
+.trust__logos { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px clamp(28px, 4.5vw, 64px); }
+.trust__logos li { display: flex; align-items: center; color: var(--ink-muted); }
+.trust__logos img { height: var(--h, 28px); width: auto; filter: brightness(0) invert(1); opacity: 0.72; }
+.trust__lockup { gap: 8px; font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
+.trust__lockup svg { width: 26px; height: 26px; fill: currentColor; }
+.trust__word { font-size: 22px; font-weight: 600; letter-spacing: 0.02em; }
+
+/* Números: sin etiquetas de sistema */
+.stats.section { padding-block: clamp(48px, 7vw, 96px); }
+.stats__grid { border-top: 0; }
+.stat__label { margin-top: 6px; }
+
+/* Slides */
+.slides__grid { display: grid; gap: clamp(20px, 2.4vw, 32px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.slides__grid a { display: block; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--line); background: var(--surface-card); transition: transform var(--dur-fast) ease, border-color var(--dur-fast) ease; }
+.slides__grid a:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--ink) 40%, transparent); }
+.slides__grid img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+.slides__grid p { margin-top: 12px; font-size: 17px; line-height: 1.4; }
+.slides__grid p span { display: block; margin-top: 2px; font-size: 14px; color: var(--ink-muted); }
+
+/* Escenarios */
+.ev-card h3 { margin-bottom: 0; }
+.ev-card--gni { grid-column: 1 / -1; padding: clamp(24px, 3vw, 36px); background: var(--surface-card); display: grid; gap: 8px 40px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; }
+.ev-card--gni > * { padding-inline: 0 !important; }
+.ev-card--gni h3 { font-size: clamp(22px, 2.2vw, 30px); grid-column: 1; }
+.ev-card--gni .feature__meta { grid-column: 1; }
+.gni { grid-column: 2; grid-row: 1 / span 2; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gni div { border-left: 2px solid var(--accent); padding-left: 16px; }
+.gni dt { font-size: 14px; color: var(--ink-muted); }
+.gni dd { margin: 4px 0 0; font-size: clamp(20px, 2vw, 26px); font-weight: 500; letter-spacing: -0.02em; }
+@media (max-width: 760px) { .ev-card--gni { grid-template-columns: minmax(0, 1fr); } .gni { grid-column: 1; grid-row: auto; grid-template-columns: minmax(0, 1fr); } }
+
+/* Semblanzas plegables */
+details.bio summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; margin: 0; }
+details.bio summary::-webkit-details-marker { display: none; }
+details.bio summary::after { content: "+"; font-size: 24px; line-height: 1; color: var(--accent-text); transition: transform var(--dur-fast) ease; }
+details.bio[open] summary::after { transform: rotate(45deg); }
+details.bio[open] summary { margin-bottom: 12px; }
+details.bio p { margin-bottom: 20px; }
+
+.workshops__list li b { font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { .slides__grid a { transition: none; } .slides__grid a:hover { transform: none; } }
+/* Rótulos en sans, sin mayúsculas forzadas */
+.feature__meta, .sig .talk__meta, .alts span, .workshops__meta, .teaser figcaption { font: 500 14px/1.5 var(--font-sans); letter-spacing: 0; text-transform: none; }
+.alts span { font-weight: 400; color: var(--ink-muted); }
