@@ -16,7 +16,7 @@
 - Del Excel a la IA: por dónde empezar sin tirar lo que ya funciona (keynote 30 min o taller 90 min)
 - De Big Tech a emprendedor: lo que Google, Meta, Uber y Accenture no te enseñan sobre escalar (charla informal, panel o podcast)
 - Recupera 10 horas a la semana con IA: una ruta de 3 niveles para tu equipo de marketing (masterclass 60–90 min)
-- Cerebros distintos, mejores sistemas: TDAH, aprendizaje y automatización (keynote 30 min)
+- El chatbot espera, el LLM asiste, el agente ejecuta: diferencias entre chatbots, LLMs y agentes de IA, con ejercicio práctico (charla o taller 60–90 min)
 
 ## Para organizadores
 - Formatos: keynote, panel, charla informal, podcast y taller.
